@@ -17,3 +17,5 @@ You can flush command queues for data transmission by calling `Wait_For_Data()` 
 
 Similarly, command queue for kernel execution can be flushed by calling `Wait_For_Commands()` function: <br>
 `thread->Wait_For_Commands();`
+
+All functions of `scow_Steel_Thread` return value of type `ret_code`, which has `CL_SUCCESS` value in case of success, or error code otherwise.
